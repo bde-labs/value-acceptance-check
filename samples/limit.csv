@@ -1,0 +1,4 @@
+casefile_id,offer_type,offer_date,note_date,units,property_type,occupancy,loan_feature,purchase_price,estimated_value,du_recommendation,underwriting,gift_of_equity,appraisal_obtained,subject_rental_income_used,sfc_delivered,property_data_date
+CF-300,VA,2026-07-31,2026-09-15,1,sfr,principal,,900000.00,1050000.00,approve_eligible,du,no,no,no,801,
+CF-301,VA,2026-07-31,2026-09-15,1,sfr,principal,,999999.99,999999.99,approve_eligible,du,no,no,no,801,
+CF-302,VA,2026-07-31,2026-09-15,1,sfr,principal,,1000000.00,950000.00,approve_eligible,du,no,no,no,801,
