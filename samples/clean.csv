@@ -1,0 +1,4 @@
+casefile_id,offer_type,offer_date,note_date,units,property_type,occupancy,loan_feature,purchase_price,estimated_value,du_recommendation,underwriting,gift_of_equity,appraisal_obtained,subject_rental_income_used,sfc_delivered,property_data_date
+CF-100,VA,2026-07-31,2026-09-15,1,sfr,principal,,400000.00,410000.00,approve_eligible,du,no,no,no,801,
+CF-101,VA+PD,2026-07-31,2026-09-15,1,sfr,principal,,400000.00,410000.00,approve_eligible,du,no,no,no,774,2026-08-20
+CF-102,VA+PD,2026-07-31,2026-09-15,1,condo,investment,,250000.00,260000.00,approve_eligible,du,no,no,no,774,2026-08-20

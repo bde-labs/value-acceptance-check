@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+python3 -B -m unittest discover -s tests -t . || fail=1
+for f in clean ineligible limit exercise age property_data bad_header; do
+  python3 -B -m value_acceptance_check samples/$f.csv >/dev/null 2>&1
+  code=$?
+  case $f in
+    ineligible|limit|exercise|age|property_data) exp=1 ;;
+    bad_header) exp=2 ;;
+    *) exp=0 ;;
+  esac
+  [ "$code" -eq "$exp" ] || { echo "expected exit $exp for samples/$f.csv, got $code"; fail=1; }
+done
+python3 -B -m value_acceptance_check --bogus >/dev/null 2>&1
+[ $? -eq 2 ] || { echo "expected exit 2 for --bogus"; fail=1; }
+if [ $fail -eq 0 ]; then echo "check: ok"; else echo "check: FAILED"; fi
+exit $fail
